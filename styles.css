@@ -149,7 +149,7 @@ body.is-open .page-shell {
 .intro-date { animation: intro-rise .8s .5s both; color: #d0deec; font-size: 11px; font-weight: 600; letter-spacing: .22em; margin: 12px 0 0; text-transform: none; }
 .intro-date span { color: #e4c881; margin: 0 5px; }
 .intro-crown { animation: crown-glint 4s ease-in-out infinite, intro-rise 1s .12s both; display: block; filter: drop-shadow(0 8px 12px rgba(75,117,157,.2)); height: clamp(75px, 11vh, 105px); margin: -13px 0 -7px -19px; object-fit: contain; object-position: left center; width: clamp(145px, 23vw, 210px); }
-.intro-copy { animation: intro-rise .8s .65s both; color: #d5e0ec; font-family: var(--serif); font-size: clamp(16px, 1.7vw, 19px); font-style: italic; line-height: 1.6; margin: 24px 0 23px; }
+.intro-copy { animation: intro-rise .8s .65s both; color: #d5e0ec; font-family: var(--serif); font-size: clamp(21px, 2.2vw, 25px); font-style: italic; line-height: 1.5; margin: 24px 0 23px; }
 .intro-open { animation: intro-rise .8s .8s both, button-glow 2.8s 1.7s ease-in-out infinite; background: linear-gradient(115deg, #d8c18d, #f1e2bb 48%, #c9ad70); background-size: 200% 100%; box-shadow: 0 8px 28px rgba(0,0,0,.2); color: #1b3555; min-height: 53px; }
 .intro-open:hover { background-position: 100% 0; }
 .intro-hint { animation: intro-rise .8s 1s both; color: #a9bfd5; font-size: 9px; letter-spacing: .17em; margin: 15px 0 0; text-transform: none; }
@@ -174,7 +174,7 @@ body.is-open .page-shell {
   .intro-copy-block h1 { font-size: clamp(40px, 10.5vw, 57px); }
   .intro-name { font-size: clamp(45px, 12vw, 66px); }
   .intro-date { font-size: 9px; margin-top: 6px; }
-  .intro-copy { font-size: 14px; margin: 11px 0 12px; }
+  .intro-copy { font-size: 18px; margin: 11px 0 12px; }
   .intro-open { min-height: 45px; }
   .intro-hint { font-size: 8px; margin-top: 9px; }
   .intro-portrait { margin-top: -1px; min-height: 0; }
@@ -192,7 +192,7 @@ body.is-open .page-shell {
   .intro-copy-block h1 { font-size: clamp(24px, 9vw, 34px); white-space: normal; }
   .intro-name { font-size: clamp(36px, 12vw, 48px); }
   .intro-date { font-size: 8px; letter-spacing: .12em; }
-  .intro-copy { font-size: 12px; }
+  .intro-copy { font-size: 16px; }
   .intro-open { font-size: 11px; min-height: 40px; padding: 0 12px; width: 100%; }
   .intro-hint { font-size: 7px; letter-spacing: .1em; }
 }
