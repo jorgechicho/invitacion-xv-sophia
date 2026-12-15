@@ -523,6 +523,12 @@ footer .footer-date { font-family: var(--sans); font-size: 10px; letter-spacing:
   footer { padding: 23px 20px; }
 }
 
+@media (max-width: 350px) {
+  .whatsapp-button { grid-template-columns: 24px minmax(0, 1fr) 24px; gap: 4px; padding-left: 8px; padding-right: 8px; }
+  .whatsapp-button svg { height: 22px; width: 22px; }
+  .whatsapp-arrow { font-size: 24px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: .01ms !important;
