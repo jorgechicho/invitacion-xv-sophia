@@ -368,6 +368,10 @@ body.is-open .page-shell {
 .detail-card h3 { color: var(--blue-deep); font-family: var(--serif); font-size: 24px; font-weight: 500; margin: 0 0 6px; }
 .detail-card > p:not(.detail-label) { color: var(--muted); font-size: 14px; margin: 0; }
 .detail-card .event-time { color: var(--blue-deep); font-family: var(--serif); font-size: 15px; margin-top: 8px; }
+.detail-card:first-child .detail-label { font-size: 15px; letter-spacing: .1em; }
+.detail-card:first-child h3 { font-size: 32px; }
+.detail-card:first-child > p:not(.detail-label) { font-size: 19px; }
+.detail-card:first-child .event-time { font-size: 20px; }
 .event-time span { color: var(--gold); font-size: 18px; margin-right: 5px; }
 .text-link { color: var(--blue); display: inline-block; font-size: 12px; font-weight: 700; margin-top: 16px; text-decoration-color: rgba(71,125,181,.4); text-underline-offset: 4px; }
 .text-link:hover { color: var(--blue-deep); }
@@ -495,6 +499,10 @@ footer .footer-date { font-family: var(--sans); font-size: 10px; letter-spacing:
   .section-intro { font-size: 14px; margin-bottom: 30px; }
   .details-grid { gap: 12px; grid-template-columns: 1fr; max-width: 420px; }
   .detail-card { padding: 23px 16px 25px; }
+  .detail-card:first-child .detail-label { font-size: 16px; }
+  .detail-card:first-child h3 { font-size: 35px; }
+  .detail-card:first-child > p:not(.detail-label) { font-size: 20px; }
+  .detail-card:first-child .event-time { font-size: 21px; }
   .verse { margin-top: 46px; }
   footer { padding: 23px 20px; }
 }
